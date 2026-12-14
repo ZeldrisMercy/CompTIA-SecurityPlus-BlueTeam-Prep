@@ -1,4 +1,10 @@
+<img src="../assets/banners/practice.svg" width="100%" alt="Section banner">
+
 # Mock A · Timed practice
+
+![Time](https://img.shields.io/badge/Time-45%20min-1f6feb?style=flat-square) ![Questions](https://img.shields.io/badge/Questions-20-123b62?style=flat-square) ![Labs](https://img.shields.io/badge/Labs-A1%20%2B%20A2-c8102e?style=flat-square)
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
 
 Allow **45 minutes** for 20 objective questions and labs A1 and A2. A suggested split is 25 minutes for the questions, 15 for the labs and five for review. Record your selections and confidence (L/M/H) before opening any answers. Multiple-response items require both correct selections.
 
@@ -157,3 +163,11 @@ Allow **45 minutes** for 20 objective questions and labs A1 and A2. A suggested 
 [Lab A1](Applied-Labs.md#a1) · [Lab A2](Applied-Labs.md#a2)
 
 After completing both labs, open the [answer key](Mock-A-Answers.md). Record MCQ __/20 and practical __/12.
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
+
+</div>

@@ -1,4 +1,11 @@
+<img src="../assets/banners/practice.svg" width="100%" alt="Section banner">
+
 # Mock B · Answer key
+
+> [!WARNING]
+> **Answer key.** Finish the exam and write your confidence (L/M/H) for every item before reading further.
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
 
 | Item | Key | Objective | Deciding evidence |
 |---|---|---|---|
@@ -24,3 +31,11 @@
 | 20 | B | 2.4 | The pattern uses a common guess across many accounts. |
 
 [Solutions for B1 and B2](Applied-Labs-Key.md). Score each practical field independently.
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
+
+</div>

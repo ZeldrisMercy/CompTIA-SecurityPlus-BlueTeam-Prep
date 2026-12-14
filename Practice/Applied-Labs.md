@@ -1,4 +1,10 @@
+<img src="../assets/banners/practice.svg" width="100%" alt="Section banner">
+
 # Applied labs · Mock exams A and B
+
+![Labs](https://img.shields.io/badge/Labs-4-c8102e?style=flat-square) ![Scoring](https://img.shields.io/badge/Scoring-1%20point%20per%20field-0b7285?style=flat-square)
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
 
 Record one decision per numbered field. Each field is worth one point. Use the exhibits as the environment of record. Open [the worked solutions](Applied-Labs-Key.md) after the timed session.
 
@@ -78,3 +84,11 @@ Hardware identity is independently verified for all four. On remediation, device
 4. Who accepts the residual PLANT risk under this policy?
 5. Name two fields that make the PLANT exception reviewable (one field, both required).
 6. Give a closure check for EDGE that tests whether the vulnerable condition is gone.
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
+
+</div>

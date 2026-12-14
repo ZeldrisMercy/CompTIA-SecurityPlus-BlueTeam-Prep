@@ -1,4 +1,8 @@
+<img src="assets/banners/concepts.svg" width="100%" alt="Section banner">
+
 # Concepts and applied reasoning
+
+[🏠 Home](README.md) · [📚 Modules](Modules/README.md) · [🎯 PBQ workbook](Practice/PBQ-Workbook.md)
 
 Choose a lesson or go directly to a technical submodule. Each lesson also includes a handwritten recall prompt and a case to solve before checking the worked answer.
 
@@ -87,3 +91,12 @@ Choose a lesson or go directly to a technical submodule. Each lesson also includ
 | [5.4](Modules/05%20-%20Security%20Program%20Management%20and%20Oversight/5.4%20-%20Compliance%20and%20Privacy.md) | Data subject, controller, processor, retention |
 | [5.5](Modules/05%20-%20Security%20Program%20Management%20and%20Oversight/5.5%20-%20Audits%20and%20Assessments.md) | Attestation, independent assessment, audit scope |
 | [5.6](Modules/05%20-%20Security%20Program%20Management%20and%20Oversight/5.6%20-%20Security%20Awareness.md) | Security awareness, reporting latency, actionable report rate |
+
+---
+
+<div align="center">
+
+[🏠 Home](README.md) · [📚 Modules](Modules/README.md) · [🎯 PBQ workbook](Practice/PBQ-Workbook.md)
+
+
+</div>

@@ -1,4 +1,8 @@
+<img src="../assets/banners/domain-5.svg" width="100%" alt="Domain 5 banner">
+
 # ⚖️ Domain 5 · Security Program Management and Oversight
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
 
 **20% of SY0-701 · 6 objectives**
 
@@ -36,7 +40,6 @@ Assign decision rights and translate objectives into policies, mandatory standar
 
 **SOC decision.** After an access exception, document decision authority, expiry, compensating controls and evidence for revision. Monitor outcomes and update the standard when exceptions indicate a recurring design gap.
 
-
 ---
 
 ## 5.2 · Risk Management
@@ -58,7 +61,6 @@ Identify, assess, analyze, treat, report and monitor risk. Connect priorities to
 **Treatment and oversight.** A risk register stores owners, indicators, thresholds and responses. Appetite is the broad willingness to take risk and may be expansionary, conservative or neutral; tolerance sets acceptable variation. Transfer shares defined consequences, avoidance removes the activity, mitigation reduces risk, and acceptance acknowledges residual risk. Document exceptions or exemptions under policy.
 
 **Business impact.** BIA identifies critical functions, dependencies and disruption costs. RTO targets restoration time and RPO targets acceptable data loss in time. MTTR tracks average repair time and MTBF average time between failures. Use metrics to test whether the design meets the objectives.
-
 
 ---
 
@@ -82,7 +84,6 @@ Evaluate what a vendor can access, how its controls are verified and what eviden
 
 **SOC decision.** Ask the managed service provider for incident notice terms, subcontractor visibility and proof of access review. Assign an internal owner and record follow-up for unmet obligations.
 
-
 ---
 
 ## 5.4 · Compliance and Privacy
@@ -104,7 +105,6 @@ Map obligations to controls, evidence, owners and reporting. Escalate jurisdicti
 **Data rights and roles.** Identify data subjects, controllers, processors and ownership. Track collection, use, inventory and retention. Evaluate local, regional, national and cross-border requirements. A deletion request requires identity verification, scope review, retention checks and traceable fulfillment under the applicable rules.
 
 **SOC decision.** For an exposure involving personal data, preserve facts, involve the privacy owner and record affected data and locations. Let the responsible authority determine external reporting duties.
-
 
 ---
 
@@ -128,7 +128,6 @@ Select assurance based on the question, evidence standard, independence and perm
 
 **SOC decision.** An assessor asks for proof of quarterly access review. Supply a population, approval records, exception tickets and evidence that removals took effect.
 
-
 ---
 
 ## 5.6 · Security Awareness
@@ -151,5 +150,12 @@ Build a recurring program around behaviors people can recognize, report and repe
 
 **SOC decision.** After a simulation, reward prompt reporting, clarify the reporting channel and tune training where ambiguity was high. Use aggregate results to improve the program.
 
-
 [CompTIA official exam objectives](https://lecbyo.files.cmp.optimizely.com/download/cf25ec24b8a511ef9ecbb69c0f9687be)
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
+
+</div>
