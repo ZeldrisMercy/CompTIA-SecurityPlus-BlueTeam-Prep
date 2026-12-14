@@ -13,7 +13,7 @@ Estudei e fiz a prova em inglês. Passei no SY0-701 em 12 de dezembro de 2026. R
 
 ## Módulos completos
 
-Cada objetivo tem caderno manuscrito, notas técnicas, investigação SOC, distinções de prova, avaliação e critérios de conclusão. Comece pelo [índice dos 28 módulos](Concept-Index.md).
+No [índice dos 28 módulos](Concept-Index.md), você pode ir direto ao mecanismo que quer estudar. Por exemplo, o módulo 4.6 acompanha uma mudança de função desde o diretório até a aplicação. O grupo de folha de pagamento foi removido, mas uma sessão antiga continua aberta. Que acesso ainda precisa ser revogado e onde você comprovaria a revogação? [Abrir o caso e conferir a decisão](Modules/4.6.md#decision-exercise).
 
 **Cadernos integrais em PDF:** [Domínio 1](PDF/Domain-1-Notebook.pdf) · [Domínio 2](PDF/Domain-2-Notebook.pdf) · [Domínio 3](PDF/Domain-3-Notebook.pdf) · [Domínio 4](PDF/Domain-4-Notebook.pdf) · [Domínio 5](PDF/Domain-5-Notebook.pdf)
 
