@@ -2,7 +2,7 @@
 
 **28% of SY0-701 · 9 objectives**
 
-[Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
+[Full domain lessons](../Modules/04%20-%20Security%20Operations/README.md) · [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
 ### Field note · How much does the firewall record prove?
 

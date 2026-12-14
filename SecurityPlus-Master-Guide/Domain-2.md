@@ -2,7 +2,7 @@
 
 **22% of SY0-701 · 5 objectives**
 
-[Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
+[Full domain lessons](../Modules/02%20-%20Threats%2C%20Vulnerabilities%20and%20Mitigations/README.md) · [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
 ### Field note · From a payment request to a defensible finding
 

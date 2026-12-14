@@ -2,7 +2,7 @@
 
 **20% of SY0-701 · 6 objectives**
 
-[Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
+[Full domain lessons](../Modules/05%20-%20Security%20Program%20Management%20and%20Oversight/README.md) · [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
 ### Field note · Who owns the exception?
 

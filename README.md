@@ -9,11 +9,17 @@
 
 Estudei e fiz a prova em inglês. Passei no SY0-701 em 12 de dezembro de 2026. Reuni aqui as notas dos 28 objetivos e os exercícios que uso para revisitar as decisões da prova com olhar de SOC.
 
-[Índice de conceitos por nome e aplicação nos 28 objetivos](Concept-Index.md)
+## Trilha por domínio
 
-## Módulos completos
+| Domínio | Peso na prova | Objetivos |
+|---|---:|---|
+| [01 - General Security Concepts](Modules/01%20-%20General%20Security%20Concepts/README.md) | 12% | 1.1–1.4 |
+| [02 - Threats, Vulnerabilities and Mitigations](Modules/02%20-%20Threats%2C%20Vulnerabilities%20and%20Mitigations/README.md) | 22% | 2.1–2.5 |
+| [03 - Security Architecture](Modules/03%20-%20Security%20Architecture/README.md) | 18% | 3.1–3.4 |
+| [04 - Security Operations](Modules/04%20-%20Security%20Operations/README.md) | 28% | 4.1–4.9 |
+| [05 - Security Program Management and Oversight](Modules/05%20-%20Security%20Program%20Management%20and%20Oversight/README.md) | 20% | 5.1–5.6 |
 
-No [índice dos 28 módulos](Concept-Index.md), você pode ir direto ao mecanismo que quer estudar. Por exemplo, o módulo 4.6 acompanha uma mudança de função desde o diretório até a aplicação. O grupo de folha de pagamento foi removido, mas uma sessão antiga continua aberta. Que acesso ainda precisa ser revogado e onde você comprovaria a revogação? [Abrir o caso e conferir a decisão](Modules/4.6.md#decision-exercise).
+[Buscar um conceito ou submódulo](Concept-Index.md) · [Abrir a pasta de módulos](Modules/)
 
 **Cadernos integrais em PDF:** [Domínio 1](PDF/Domain-1-Notebook.pdf) · [Domínio 2](PDF/Domain-2-Notebook.pdf) · [Domínio 3](PDF/Domain-3-Notebook.pdf) · [Domínio 4](PDF/Domain-4-Notebook.pdf) · [Domínio 5](PDF/Domain-5-Notebook.pdf)
 

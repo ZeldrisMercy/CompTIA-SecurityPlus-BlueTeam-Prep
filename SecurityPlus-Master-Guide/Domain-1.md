@@ -2,7 +2,7 @@
 
 **12% of SY0-701 · 4 objectives**
 
-[Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
+[Full domain lessons](../Modules/01%20-%20General%20Security%20Concepts/README.md) · [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
 ### Field note · Who can end an active session?
 
