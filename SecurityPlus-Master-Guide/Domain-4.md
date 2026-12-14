@@ -25,6 +25,12 @@ flowchart TD
 
 Establish, deploy and maintain a baseline. Measure drift and validate the setting on the target platform before broad rollout.
 
+<a name="decision-4-1"></a>
+
+### Names and applied reasoning
+
+**EAP-TLS, Extended Key Usage (EKU), Subject Alternative Name (SAN).** A trusted issuer alone cannot authorize a RADIUS server. Verify expected server identity and Server Authentication usage. For the endpoint, verify inventory identity, Client Authentication usage, validity and revocation under policy.
+
 ### Field notes
 
 **Hardening targets.** Workstations and servers need minimal services and current protection; switches and routers need management restrictions; cloud resources need secure policies and logging. Mobile, IoT, embedded, ICS/SCADA and RTOS equipment require device-specific baselines and approved patch windows.
@@ -41,6 +47,12 @@ Establish, deploy and maintain a baseline. Measure drift and validate the settin
 ### Notebook summary
 
 Know what you own, who is accountable and what information the asset handles throughout its lifecycle.
+
+<a name="decision-4-2"></a>
+
+### Names and applied reasoning
+
+**Asset owner, custodian, legal hold, sanitization.** A disk reaches disposal while its records are under hold. Identify the owner and preservation scope before authorizing destruction. Retain custody and disposition evidence against the asset identifier.
 
 ### Field notes
 
@@ -59,6 +71,12 @@ Know what you own, who is accountable and what information the asset handles thr
 
 Discover, confirm, prioritize, remediate and validate vulnerabilities against the asset context and organizational risk.
 
+<a name="decision-4-3"></a>
+
+### Names and applied reasoning
+
+**Software Bill of Materials (SBOM), Common Vulnerabilities and Exposures (CVE), CVSS.** An SBOM identifies a dependency. Compare its version to the advisory, verify the deployed build, and check whether the pipeline blocks the affected release. An inventory entry by itself enforces no gate.
+
 ### Field notes
 
 **Discovery.** Use scans, static and dynamic application analysis, dependency monitoring and software bills of materials (SBOMs). Add OSINT, vendor feeds, industry sharing, monitored dark-web intelligence, audits, authorized security testing and responsible disclosure or bounty programs.
@@ -75,6 +93,12 @@ Discover, confirm, prioritize, remediate and validate vulnerabilities against th
 ### Notebook summary
 
 Build an evidence pipeline from collection and aggregation to alert triage, response, validation and archival.
+
+<a name="decision-4-4"></a>
+
+### Names and applied reasoning
+
+**Security Information and Event Management (SIEM), Security Orchestration, Automation and Response (SOAR).** Use the SIEM to correlate endpoint and network events. Use the SOAR workflow to enrich the case and route containment for approval. Decide which product function matters by asking whether the requested output is evidence or an action.
 
 ### Field notes
 
@@ -93,6 +117,12 @@ Build an evidence pipeline from collection and aggregation to alert triage, resp
 
 Select controls by placement, signal and enforcement action, then verify expected traffic and blocked behavior.
 
+<a name="decision-4-5"></a>
+
+### Names and applied reasoning
+
+**Cloud Access Security Broker (CASB), Data Loss Prevention (DLP), Network Access Control (NAC), File Integrity Monitoring (FIM).** For sensitive uploads to SaaS, use cloud visibility and a data movement policy. NAC decides network admission; FIM reports local changes. Identify the asset, enforcement point and desired outcome before selecting two tools.
+
 ### Field notes
 
 **Network and hosts.** Review ordered firewall rules, screened subnets, ports and transport. IDS trends and signatures inform triage; IPS can enforce. Agent and proxy web filters use URL reputation, categories and block rules. DNS filtering controls requested destinations. Group Policy and SELinux enforce host settings. File integrity monitoring (FIM) tracks changes, NAC controls network access, EDR observes and responds on endpoints, XDR correlates across sources, and behavior analytics detects deviations.
@@ -109,6 +139,12 @@ Select controls by placement, signal and enforcement action, then verify expecte
 ### Notebook summary
 
 Verify identity, provision needed access, re-attest entitlements and revoke access across the full lifecycle.
+
+<a name="decision-4-6"></a>
+
+### Names and applied reasoning
+
+**SAML, OAuth 2.0, OpenID Connect (OIDC), LDAP.** A service provider expects a signed XML sign-in assertion: choose SAML. An app needs delegated API scope: OAuth. An OpenID Connect ID token conveys authenticated identity. LDAP queries the directory. Name the artifact the relying application consumes.
 
 ### Field notes
 
@@ -127,6 +163,12 @@ Verify identity, provision needed access, re-attest entitlements and revoke acce
 
 Automate repeatable actions and coordinate tools only when policy, inputs, approval and validation are clear.
 
+<a name="decision-4-7"></a>
+
+### Names and applied reasoning
+
+**Automation, orchestration, guardrail.** A low-confidence detection could isolate a production cluster. Automate ticket creation and evidence collection, then require approval for isolation. Check scope, idempotency and the rollback path before enabling the workflow.
+
 ### Field notes
 
 **Safe use cases.** Provision users and resources, enforce guardrails and security groups, open or escalate tickets, change services or access and run continuous integration tests. APIs should use dedicated scoped identities and log each action. Orchestration coordinates actions across systems while automation can execute a single task.
@@ -144,6 +186,12 @@ Automate repeatable actions and coordinate tools only when policy, inputs, appro
 
 Prepare, detect, analyze, contain, eradicate, recover and learn. Adjust ordering when the situation requires immediate action to prevent greater harm.
 
+<a name="decision-4-8"></a>
+
+### Names and applied reasoning
+
+**Chain of custody, order of volatility, playbook, runbook.** On a stable isolated host, memory can disappear on shutdown. Record who acquired it, when, how and its integrity information. A playbook assigns response decisions; a runbook describes the acquisition procedure.
+
 ### Field notes
 
 **Practice and analysis.** Train roles and test through table tops and simulations. Threat hunting tests a hypothesis proactively. Root cause analysis reconstructs the contributing conditions. A playbook defines decisions and roles; a runbook details a specific execution sequence.
@@ -160,6 +208,12 @@ Prepare, detect, analyze, contain, eradicate, recover and learn. Adjust ordering
 ### Notebook summary
 
 Pick the source that can actually answer the question. Build a timeline across clocks, identities and systems.
+
+<a name="decision-4-9"></a>
+
+### Names and applied reasoning
+
+**Process lineage, flow records, application receipts.** A permitted HTTPS connection shows a path and timing. Join endpoint process/socket data to proxy or application upload evidence before stating what left. If content visibility is missing, record that gap explicitly.
 
 ### Field notes
 

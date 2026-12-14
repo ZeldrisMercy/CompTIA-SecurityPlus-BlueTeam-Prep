@@ -9,6 +9,8 @@
 
 Estudei e fiz a prova em inglês. Passei no SY0-701 em 12 de dezembro de 2026. Reuni aqui as notas dos 28 objetivos e os exercícios que uso para revisitar as decisões da prova com olhar de SOC.
 
+[Índice de conceitos por nome e aplicação nos 28 objetivos](Concept-Index.md)
+
 ## Três casos para abrir o caderno
 
 | Caso | Decisão que o exercício pede |

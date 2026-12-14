@@ -22,6 +22,12 @@ flowchart TD
 
 Assign decision rights and translate objectives into policies, mandatory standards and usable operating procedures.
 
+<a name="decision-5-1"></a>
+
+### Names and applied reasoning
+
+**Policy, standard, procedure, guideline.** The policy requires secure remote access. A standard sets mandatory MFA and VPN requirements. A procedure gives support the steps. A guideline recommends a preferred approach. A successfully followed procedure can still violate the policy if the procedure is outdated.
+
 ### Field notes
 
 **Documents and obligations.** Policies establish intent for acceptable use, information security, continuity, recovery, incident response, secure development and change management. Standards define required password, access, physical and encryption settings. Procedures and playbooks describe execution; guidelines advise. Track legal, regulatory and industry obligations at relevant local, national and global levels.
@@ -38,6 +44,12 @@ Assign decision rights and translate objectives into policies, mandatory standar
 ### Notebook summary
 
 Identify, assess, analyze, treat, report and monitor risk. Connect priorities to business impact and ownership.
+
+<a name="decision-5-2"></a>
+
+### Names and applied reasoning
+
+**Risk transfer, avoidance, mitigation, acceptance; Business Impact Analysis (BIA), Business Continuity Plan (BCP).** Insurance transfers specified financial consequences. Discontinuing the activity avoids the exposure. A BIA identifies functions and impacts; a BCP assigns continuity actions. Select the response from the business decision actually described.
 
 ### Field notes
 
@@ -56,6 +68,12 @@ Identify, assess, analyze, treat, report and monitor risk. Connect priorities to
 
 Evaluate what a vendor can access, how its controls are verified and what evidence is required throughout the relationship.
 
+<a name="decision-5-3"></a>
+
+### Names and applied reasoning
+
+**Service-Level Agreement (SLA), right to audit, due diligence.** A supplier meets uptime commitments, but its audit excludes the subcontractor holding your records. Use contractual evidence rights to obtain assurance over the missing scope. Uptime measurements answer a different question.
+
 ### Field notes
 
 **Selection and review.** Conduct due diligence, declare conflicts, assess supply-chain dependencies and check questionnaire answers against audit evidence, independent assessments and authorized test reports. Specify a right to audit when needed. Set rules of engagement for any assessment and monitor conditions after onboarding.
@@ -72,6 +90,12 @@ Evaluate what a vendor can access, how its controls are verified and what eviden
 ### Notebook summary
 
 Map obligations to controls, evidence, owners and reporting. Escalate jurisdiction-specific questions to the appropriate privacy or legal owner.
+
+<a name="decision-5-4"></a>
+
+### Names and applied reasoning
+
+**Data subject, controller, processor, retention.** A verified deletion request reaches a processor during a records hold. Identify the controller, scope and retention obligations. Document the authorized disposition and evidence of completion.
 
 ### Field notes
 
@@ -90,6 +114,12 @@ Map obligations to controls, evidence, owners and reporting. Escalate jurisdicti
 
 Select assurance based on the question, evidence standard, independence and permitted scope.
 
+<a name="decision-5-5"></a>
+
+### Names and applied reasoning
+
+**Attestation, independent assessment, audit scope.** A control operator signs a statement that access reviews occur. To establish operating effectiveness, inspect the sampled approvals and removals. If independence is required, check who performed the assessment and which systems it covered.
+
 ### Field notes
 
 **Audit forms.** An attestation formally declares or confirms a claim. Internal audits, compliance checks, audit committees and self-assessments provide different independence. External approaches include regulator examinations, independent third-party audits and other assessments. Link findings to controls, evidence, owners and remediation.
@@ -106,6 +136,12 @@ Select assurance based on the question, evidence standard, independence and perm
 ### Notebook summary
 
 Build a recurring program around behaviors people can recognize, report and repeat.
+
+<a name="decision-5-6"></a>
+
+### Names and applied reasoning
+
+**Security awareness, reporting latency, actionable report rate.** After a phishing exercise, attendance shows participation. Compare time to first report and the proportion of actionable reports to evaluate the response behavior. Review the reporting channel when employees recognized the lure but could not escalate it.
 
 ### Field notes
 

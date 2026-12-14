@@ -23,6 +23,12 @@ flowchart TD
 
 Map responsibility, trust boundaries and operational constraints before selecting an architecture.
 
+<a name="decision-3-1"></a>
+
+### Names and applied reasoning
+
+**Infrastructure as a Service (IaaS), shared responsibility.** In a rented VM, the provider maintains the hypervisor while the tenant patches its guest. In an on-premises virtualization cluster the same team may own both. Identify service model and contract before assigning a remediation ticket.
+
 ### Field notes
 
 **Cloud and computing models.** Cloud responsibility varies by service and contract. Hybrid adds cross-environment identity and logging considerations. On-premises usually retains hardware and platform duties. Review vendors and infrastructure as code (IaC) templates. Serverless retains application, identity and data duties. Microservices multiply service identities and interfaces. Containers share a host kernel while virtual machines run separate guest kernels.
@@ -39,6 +45,12 @@ Map responsibility, trust boundaries and operational constraints before selectin
 ### Notebook summary
 
 Place a control where it can see or enforce the relevant traffic and choose its failure behavior deliberately.
+
+<a name="decision-3-2"></a>
+
+### Names and applied reasoning
+
+**802.1X, Extensible Authentication Protocol (EAP), RADIUS.** The switch controls admission, EAP carries the authentication exchange and RADIUS commonly links the authenticator to AAA. A valid certificate can establish identity while network authorization still restricts the device to a remediation VLAN.
 
 ### Field notes
 
@@ -57,6 +69,12 @@ Place a control where it can see or enforce the relevant traffic and choose its 
 
 Choose protection based on classification, state, authorized purpose and legal location.
 
+<a name="decision-3-3"></a>
+
+### Names and applied reasoning
+
+**Masking, tokenization, hashing.** Support needs the last four digits, analytics needs a stable substitute and release verification needs a fingerprint. Choose masking, tokenization or hashing according to the operation. Identify who can recover or access the original value.
+
 ### Field notes
 
 **Type and classification.** Identify regulated records, trade secrets, intellectual property, legal and financial information and whether it is human-readable. Use policy-defined labels such as public, private, sensitive, confidential, restricted or critical. Record owner, processing location and access route. Geolocation describes where data resides; sovereignty concerns applicable jurisdiction.
@@ -73,6 +91,12 @@ Choose protection based on classification, state, authorized purpose and legal l
 ### Notebook summary
 
 Design separately for continuity, component failure and restoration after corruption or compromise.
+
+<a name="decision-3-4"></a>
+
+### Names and applied reasoning
+
+**Recovery Point Objective (RPO), Recovery Time Objective (RTO).** Outage at 10:40, latest clean point 10:15, service validated at 11:50. Data loss is 25 minutes and downtime is 70 minutes. Count serial backup dependencies and take the longer parallel branch before adding validation time.
 
 ### Field notes
 

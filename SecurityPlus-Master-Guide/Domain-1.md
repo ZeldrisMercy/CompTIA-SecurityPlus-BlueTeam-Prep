@@ -24,6 +24,12 @@ sequenceDiagram
 
 Classify a control along two independent axes: its category identifies how it is implemented, while its function identifies the effect it is intended to produce.
 
+<a name="decision-1-1"></a>
+
+### Names and applied reasoning
+
+**Preventive, detective, directive, compensating controls.** A guard checks identity during a badge-reader outage. Physical presence describes implementation. Substituting for the failed reader explains the compensating function. Ask which axis the question requests before classifying.
+
 ### Field notes
 
 **Categories.** Technical controls are enforced by technology, managerial controls direct risk and governance, operational controls depend on people and process, and physical controls act on the physical environment. An access policy is managerial, guard patrols are operational, a bollard is physical and a firewall is technical.
@@ -40,6 +46,12 @@ Classify a control along two independent axes: its category identifies how it is
 ### Notebook summary
 
 Separate the security outcome (CIA), the access lifecycle (AAA) and the decision architecture (Zero Trust).
+
+<a name="decision-1-2"></a>
+
+### Names and applied reasoning
+
+**Policy Decision Point (PDP), Policy Engine (PE), Policy Administrator (PA), Policy Enforcement Point (PEP).** A laptop loses compliance mid-session. The engine evaluates the signal, the administrator communicates the decision, and the gateway terminates access. Verify the change in session logs. A successful sign-in alone cannot establish continued authorization.
 
 ### Field notes
 
@@ -58,6 +70,12 @@ Separate the security outcome (CIA), the access lifecycle (AAA) and the decision
 
 Treat the change as a controlled decision with an owner, a testable result and a way to recover.
 
+<a name="decision-1-3"></a>
+
+### Names and applied reasoning
+
+**Change request, maintenance window, backout plan, positive and negative tests.** The ticket approves support through a virtual private network (VPN). Narrowing an internet Remote Desktop Protocol (RDP) rule still leaves an unauthorized route. Demonstrate that support succeeds through the VPN and that direct external access fails.
+
 ### Field notes
 
 **Approval and planning.** Identify the owner, approvers and impacted stakeholders. Document the business reason, security impact, dependencies, expected downtime and operating procedure. Choose a maintenance window, capture the baseline and agree on backout triggers and responsibilities.
@@ -74,6 +92,12 @@ Treat the change as a controlled decision with an owner, a testable result and a
 ### Notebook summary
 
 Match the control to confidentiality, integrity, authenticity or key lifecycle. Record the trust assumptions for each.
+
+<a name="decision-1-4"></a>
+
+### Names and applied reasoning
+
+**Perfect Forward Secrecy (PFS), Elliptic Curve Diffie-Hellman Ephemeral (ECDHE), HKDF, AEAD.** The Domain 1 question concerned recorded sessions after a signing-key compromise. Tokenization substitutes a value. Ephemeral agreement establishes a session secret, HKDF derives keys and authenticated encryption protects records. The word *past* changes the decision.
 
 ### Field notes
 

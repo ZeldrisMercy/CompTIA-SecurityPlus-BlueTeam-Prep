@@ -21,6 +21,12 @@ flowchart TD
 
 Record actor, access position, capability, resources and suspected motive as separate findings.
 
+<a name="decision-2-1"></a>
+
+### Names and applied reasoning
+
+**Threat actor, motivation, tactic, technique, procedure.** The finance.backup exercise recorded successful authentication, bulk file reads and an external connection. That sequence supports investigation of account misuse. Verify scheduled jobs, token issuance and process ancestry before attributing espionage, insider activity or financial motive.
+
 ### Field notes
 
 **Actor categories.** Nation-state operators may pursue strategic objectives. Organized crime usually seeks revenue. Hacktivists pursue a cause, unskilled actors often rely on existing tools, and insiders have authorized proximity or access. Shadow IT describes unsanctioned technology use and creates exposure even when the intent is convenience.
@@ -37,6 +43,12 @@ Record actor, access position, capability, resources and suspected motive as sep
 ### Notebook summary
 
 The surface is what can be reached. The vector is how an actor reaches or influences it.
+
+<a name="decision-2-2"></a>
+
+### Names and applied reasoning
+
+**Business Email Compromise (BEC), smishing, vishing.** A supplier requests new payment details from its genuine mailbox. BEC describes the business fraud; smishing identifies an SMS channel. Call a previously recorded supplier number and preserve the payment approval trail.
 
 ### Field notes
 
@@ -55,6 +67,12 @@ The surface is what can be reached. The vector is how an actor reaches or influe
 
 Distinguish the underlying weakness from its exploitation, exposure and impact. Classify ownership and control at the affected boundary.
 
+<a name="decision-2-3"></a>
+
+### Names and applied reasoning
+
+**Time of check / time of use (TOCTOU), race condition.** An authorization check succeeds but the object changes before the operation completes. The ordering matters even if both events look legitimate separately. Review whether validation and use apply atomically to the same object.
+
 ### Field notes
 
 **Software weaknesses.** Memory injection abuses process memory, an overflow exceeds a memory boundary, and a race can invalidate a security decision between check and use. Malicious updates abuse distribution trust. SQL injection crosses a query boundary and cross-site scripting crosses a browser content boundary. OS weaknesses can affect the kernel, services or drivers.
@@ -72,6 +90,12 @@ Distinguish the underlying weakness from its exploitation, exposure and impact. 
 
 Tie observations to plausible behaviors. Corroborate them before declaring cause or attribution.
 
+<a name="decision-2-4"></a>
+
+### Names and applied reasoning
+
+**Credential stuffing, password spraying, DNS command and control (C2), DNS amplification.** A handful of guesses across many accounts suggests spraying. Previously leaked username/password pairs suggest stuffing. For DNS, compare direction, volume, periodicity and endpoint ownership: sustained reflected replies and small periodic lookups justify different hypotheses.
+
 ### Field notes
 
 **Malware and physical indicators.** Ransomware encrypts or disrupts access, a Trojan misrepresents its purpose, a worm self-propagates, and a virus attaches to a host. Spyware and keyloggers collect activity, a logic bomb depends on a trigger, and a rootkit conceals privileged activity. Bloatware adds unwanted components and risk. Physical scenarios include forced access, RFID cloning and environmental disruption.
@@ -88,6 +112,12 @@ Tie observations to plausible behaviors. Corroborate them before declaring cause
 ### Notebook summary
 
 Reduce what is reachable, limit permissions, harden hosts and verify that controls remain effective.
+
+<a name="decision-2-5"></a>
+
+### Names and applied reasoning
+
+**Least privilege, segmentation, isolation.** HR accounts can reach a finance server. Remove unnecessary user entitlements and restrict network paths. Test both layers: a blocked route may hide excessive permissions that would still matter from an approved subnet.
 
 ### Field notes
 
