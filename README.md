@@ -11,6 +11,17 @@ Estudei e fiz a prova em inglês. Passei no SY0-701 em 12 de dezembro de 2026. R
 
 [Índice de conceitos por nome e aplicação nos 28 objetivos](Concept-Index.md)
 
+## Aulas do caderno de estudos
+
+Estas seções recuperam as aulas de setembro a novembro, incluindo o Notebook Summary manuscrito, os modelos mentais, as comparações e as aplicações em infraestrutura. O suplemento de criptografia registra a revisão feita depois da primeira aula. Para a cobertura do edital inteiro, use os cinco guias de domínio abaixo.
+
+- [1.1 · Security Controls](Study-Notebook/1.1.md)
+- [1.2 · Fundamental Security Concepts](Study-Notebook/1.2.md)
+- [1.3 · Change Management](Study-Notebook/1.3.md)
+- [1.4 · Cryptography and PKI](Study-Notebook/1.4.md)
+- [1.4-supplement · Cryptography Notebook Supplement](Study-Notebook/1.4-supplement.md)
+- [2.1 · Threat Actors and Motivations](Study-Notebook/2.1.md)
+
 ## Três casos para abrir o caderno
 
 | Caso | Decisão que o exercício pede |
