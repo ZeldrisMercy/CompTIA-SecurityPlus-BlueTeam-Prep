@@ -1,4 +1,8 @@
+<img src="../assets/banners/guide.svg" width="100%" alt="Section banner">
+
 # Quick Review
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
 
 | Pair | Decision rule |
 |---|---|
@@ -14,3 +18,11 @@
 | Transfer / avoidance | Shift defined consequences / eliminate the risky activity. |
 
 [Study hub](../README.md)
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
+
+</div>

@@ -1,4 +1,10 @@
+<img src="../assets/banners/practice.svg" width="100%" alt="Section banner">
+
 # Blue Team PBQ Workbook
+
+![Cases](https://img.shields.io/badge/Cases-8-c8102e?style=flat-square) ![Format](https://img.shields.io/badge/Format-performance--based-0b7285?style=flat-square)
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
 
 Eight synthetic cases modeled on the study themes. Score one point per requested field unless a case explicitly groups entries. Open the answer after attempting each case.
 
@@ -207,7 +213,6 @@ flowchart TD
     M -->|No| D
 ```
 
-
 </details>
 
 <a name="case-8"></a>
@@ -238,3 +243,11 @@ Select both chains, both data-loss intervals, both component RPO outcomes, servi
 Database full → differential → 13:35 log, which takes 45 min and loses 25 min. File full → 12:00 incremental → 13:45 incremental, which takes 41 min and loses 15 min. Both meet RPO. At 14:55 both are restored, and validation finishes at 15:07. The outage is 67 min and meets RTO. Use known-clean credentials scoped to recovery and rotate suspected production credentials through the response process.
 
 </details>
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
+
+</div>

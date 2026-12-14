@@ -1,4 +1,8 @@
+<img src="../assets/banners/domain-1.svg" width="100%" alt="Domain 1 banner">
+
 # 🔐 Domain 1 · General Security Concepts
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
 
 **12% of SY0-701 · 4 objectives**
 
@@ -38,7 +42,6 @@ Classify a control along two independent axes: its category identifies how it is
 
 **SOC decision.** A legacy system cannot run endpoint protection. Isolate it and add monitored access while planning replacement. The isolation is technically implemented and serves a compensating role in this scenario.
 
-
 ---
 
 ## 1.2 · Fundamental Security Concepts
@@ -60,7 +63,6 @@ Separate the security outcome (CIA), the access lifecycle (AAA) and the decision
 **AAA and Zero Trust.** Authenticate people with verified credentials and workloads with certificates or managed identities. Authorization applies permissions and accounting records activity. The policy engine decides, the policy administrator enables or terminates the path, and the policy enforcement point (PEP) permits, monitors or blocks it. The engine and administrator form the policy decision point (PDP). Adaptive identity, policy and risk signals limit implicit trust zones and reduce scope.
 
 **Physical and deception.** Bollards stop vehicles, fencing channels entry, vestibules control passage, and guards, badges, lighting and cameras provide complementary coverage. Infrared, pressure, microwave and ultrasonic sensors detect different physical conditions. A honeypot is a decoy system, a honeynet a decoy network, a honeyfile a decoy document and a honeytoken a traceable decoy value.
-
 
 ---
 
@@ -84,7 +86,6 @@ Treat the change as a controlled decision with an owner, a testable result and a
 
 **SOC decision.** An approved VPN path meets the support need. Record success for an authorized session and failure from an unauthorized network. If unexpected external access appears, contain it, preserve logs and follow the approved rollback and escalation process.
 
-
 ---
 
 ## 1.4 · Cryptographic Solutions
@@ -107,5 +108,12 @@ Match the control to confidentiality, integrity, authenticity or key lifecycle. 
 
 **PKI and TLS.** A CA signs certificates after validation, a CSR carries the public key and requested identity, and a trust root anchors validation. Compare self-signed and third-party certificates, wildcard scope, CRLs and OCSP. In a typical TLS 1.3 certificate handshake, ephemeral key agreement and HKDF derive traffic keys, authenticated encryption protects records, and certificate validation authenticates the server. Forward secrecy protects past sessions if the long-term signing key is later exposed. Verify a software publisher separately using a trusted signature and release metadata.
 
-
 [CompTIA official exam objectives](https://lecbyo.files.cmp.optimizely.com/download/cf25ec24b8a511ef9ecbb69c0f9687be)
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
+
+</div>

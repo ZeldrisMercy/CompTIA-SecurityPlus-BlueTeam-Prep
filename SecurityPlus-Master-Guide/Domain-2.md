@@ -1,4 +1,8 @@
+<img src="../assets/banners/domain-2.svg" width="100%" alt="Domain 2 banner">
+
 # 🔎 Domain 2 · Threats, Vulnerabilities and Mitigations
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
 
 **22% of SY0-701 · 5 objectives**
 
@@ -35,7 +39,6 @@ Record actor, access position, capability, resources and suspected motive as sep
 
 **SOC decision.** A finance service account transferred an archive. The event identifies an account and a transfer. Correlate token issuance, endpoint ownership, process lineage and the approved jobs before assigning actor type or motive.
 
-
 ---
 
 ## 2.2 · Threat Vectors and Attack Surfaces
@@ -57,7 +60,6 @@ The surface is what can be reached. The vector is how an actor reaches or influe
 **Human and supplier routes.** Phishing is deceptive solicitation. Smishing uses SMS and vishing uses voice. Impersonation and pretexting use trusted roles or stories, while business email compromise (BEC) targets business transactions. Watering holes exploit trust in regularly visited sites. Look for brand impersonation, typosquatting and misleading narratives. Providers, vendors and suppliers can introduce trusted dependencies and access.
 
 **SOC decision.** A real supplier mailbox requests new bank details. Pause payment, verify via a known channel and preserve headers and approval records. A passing domain authentication check cannot validate the financial instruction.
-
 
 ---
 
@@ -81,7 +83,6 @@ Distinguish the underlying weakness from its exploitation, exposure and impact. 
 
 **SOC decision.** Confirm a public storage policy and compare it with the approved baseline. Restrict access, preserve policy and access history, and establish what was reachable and what was accessed.
 
-
 ---
 
 ## 2.4 · Indicators of Malicious Activity
@@ -103,7 +104,6 @@ Tie observations to plausible behaviors. Corroborate them before declaring cause
 **Network and application indicators.** Distributed denial of service consumes capacity; reflection redirects third-party replies, and amplification increases volume. DNS anomalies can also reflect command and control or benign applications. Consider wireless impersonation, on-path interference, credential replay, malicious code, injection, buffer overflow, application replay, escalation, forgery and path traversal. Downgrade weakens negotiation; collision and birthday effects concern hash outputs.
 
 **Identity and evidence.** Spraying uses a small set of guesses across many accounts, brute force repeats guesses, and stuffing attempts reused credentials. Correlate lockouts, simultaneous sessions, impossible travel, blocked content, unusual resource use, outages, unexpected logging and missing records. Compare documented indicators and allow for proxy use, clock drift or collection failures.
-
 
 ---
 
@@ -127,5 +127,12 @@ Reduce what is reachable, limit permissions, harden hosts and verify that contro
 
 **SOC decision.** For an unsupported manufacturing controller, use an approved management path, segment it from other networks, monitor its interactions and assign a replacement owner. Validate blocked paths and the required process traffic.
 
-
 [CompTIA official exam objectives](https://lecbyo.files.cmp.optimizely.com/download/cf25ec24b8a511ef9ecbb69c0f9687be)
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
+
+</div>

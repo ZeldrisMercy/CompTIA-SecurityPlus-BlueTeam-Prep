@@ -1,4 +1,8 @@
+<img src="../assets/banners/domain-4.svg" width="100%" alt="Domain 4 banner">
+
 # 🛡️ Domain 4 · Security Operations
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
 
 **28% of SY0-701 · 9 objectives**
 
@@ -39,7 +43,6 @@ Establish, deploy and maintain a baseline. Measure drift and validate the settin
 
 **Application safeguards.** Validate inputs, use Secure and HttpOnly cookies as appropriate, scan code statically, verify package signing and isolate untrusted execution in sandboxes. Monitor drift and collect exceptions with owners and expiry.
 
-
 ---
 
 ## 4.2 · Asset Management
@@ -61,7 +64,6 @@ Know what you own, who is accountable and what information the asset handles thr
 **Retire and retain.** Revoke access, remove monitoring and recover entitlements as appropriate. Apply retention requirements and legal holds before sanitization or destruction. Choose a method suited to the media and disposition, then record custody and obtain destruction certification when required.
 
 **SOC decision.** An unmanaged laptop appears during investigation. Correlate its serial number, network identity and ownership before moving it to a restricted network and starting the incident process.
-
 
 ---
 
@@ -85,7 +87,6 @@ Discover, confirm, prioritize, remediate and validate vulnerabilities against th
 
 **Closure.** Rescan, audit or verify the relevant configuration and report remaining risk. A clean scan with insufficient permissions gives weak evidence, so check scanner coverage and verify the affected asset independently.
 
-
 ---
 
 ## 4.4 · Monitoring and Alerting
@@ -107,7 +108,6 @@ Build an evidence pipeline from collection and aggregation to alert triage, resp
 **Alert operations.** Normalize time and identifiers, track missing sources, scan and report on coverage, archive with retention controls and tune alerts after validation. Quarantine through approved procedures and confirm whether the action worked.
 
 **SOC decision.** For recurring outbound alerts, correlate destination flow, process ownership, DNS context and workload schedule. Tune against a stable benign condition. Keep coverage for unexpected destinations or execution paths.
-
 
 ---
 
@@ -131,7 +131,6 @@ Select controls by placement, signal and enforcement action, then verify expecte
 
 **SOC decision.** Block a known malicious domain at DNS, investigate affected endpoints with EDR and restrict sensitive uploads with DLP. Track enforcement and check unmanaged client coverage.
 
-
 ---
 
 ## 4.6 · Identity and Access Management
@@ -153,7 +152,6 @@ Verify identity, provision needed access, re-attest entitlements and revoke acce
 **Federation and factors.** SSO reuses an authenticated session, federation crosses a trust boundary. LDAP accesses a directory, SAML conveys assertions, OAuth delegates authorization and OpenID Connect adds identity. Use independent knowledge, possession or inherence factors, with location as context where relevant. Biometrics, hardware or software tokens and security keys have different assurance.
 
 **Credentials and elevation.** Favor strong unique passwords and managers, consider length, complexity, reuse, age and expiry against policy and risk, and protect enrollment for passwordless methods. Privileged access management can vault passwords, issue ephemeral credentials and elevate just in time. Confirm interoperability and revoke stale sessions when access ends.
-
 
 ---
 
@@ -177,7 +175,6 @@ Automate repeatable actions and coordinate tools only when policy, inputs, appro
 
 **SOC decision.** A validated alert creates a ticket and enriches endpoints automatically. Isolation requires an analyst approval for critical assets. Record why each action fired and verify downstream completion.
 
-
 ---
 
 ## 4.8 · Incident Response
@@ -199,7 +196,6 @@ Prepare, detect, analyze, contain, eradicate, recover and learn. Adjust ordering
 **Forensics.** Issue or follow legal hold when applicable, preserve originals, document chain of custody, acquire and hash evidence, and produce a report tied to sources. E-discovery concerns identifying and producing relevant electronically stored information. Collect volatile evidence when relevant and safe; active harm may require containment first.
 
 **SOC decision.** A workstation shows unexpected encryption. Contain spread, preserve evidence according to incident priorities, remove persistence, restore from a trusted state and check that telemetry, services and business operations are healthy.
-
 
 ---
 
@@ -223,5 +219,12 @@ Pick the source that can actually answer the question. Build a timeline across c
 
 **SOC decision.** For a suspected export, correlate application requests and account sessions with endpoint lineage and egress flow. Record what transfers are confirmed and which source would resolve uncertainty about contents.
 
-
 [CompTIA official exam objectives](https://lecbyo.files.cmp.optimizely.com/download/cf25ec24b8a511ef9ecbb69c0f9687be)
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
+
+</div>

@@ -1,4 +1,8 @@
+<img src="assets/banners/guide.svg" width="100%" alt="Section banner">
+
 # Study Method
+
+[🏠 Home](README.md) · [📚 Modules](Modules/README.md) · [⏱️ Mock A](Practice/Mock-A.md) · [⏱️ Mock B](Practice/Mock-B.md)
 
 ## Study loop
 
@@ -23,3 +27,12 @@ Record MCQ and applied scores separately. During timed simulation use selected r
 ## Reusable practice prompt
 
 > Create 15 original English scenario questions from the attached SY0-701 objective notes, with three clearly marked Select TWO items. Present them in three blocks of five and record confidence. After the last block, present two synthetic defensive PBQs with distinct fields. Delay all answers until submission. Score multiple responses all-or-nothing, score PBQ fields separately, map each correction to its objective and flag high-confidence errors and low-confidence correct answers.
+
+---
+
+<div align="center">
+
+[🏠 Home](README.md) · [📚 Modules](Modules/README.md) · [⏱️ Mock A](Practice/Mock-A.md) · [⏱️ Mock B](Practice/Mock-B.md)
+
+
+</div>

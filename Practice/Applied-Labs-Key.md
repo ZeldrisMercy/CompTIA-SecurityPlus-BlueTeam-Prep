@@ -1,4 +1,11 @@
+<img src="../assets/banners/practice.svg" width="100%" alt="Section banner">
+
 # Applied labs · Worked solutions
+
+> [!WARNING]
+> **Answer key.** Finish the exam and write your confidence (L/M/H) for every item before reading further.
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
 
 Award one point per field. Record the reasoning if two dependent answers disagree. Score each field independently against the reference. Keep the practical total separate from MCQ accuracy.
 
@@ -37,3 +44,11 @@ Award one point per field. Record the reasoning if two dependent answers disagre
 4. The designated service owner with risk-acceptance authority.
 5. Accept any two distinct items among owner, expiry/review date, scope, compensating control, residual risk and vendor-validation milestone.
 6. Confirm the fixed running build against the advisory and verify with an appropriately scoped rescan or equivalent independent validation. Also check service health after the change.
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [🎯 PBQ workbook](PBQ-Workbook.md) · [⏱️ Mock A](Mock-A.md) · [⏱️ Mock B](Mock-B.md) · [🧪 Applied labs](Applied-Labs.md)
+
+</div>

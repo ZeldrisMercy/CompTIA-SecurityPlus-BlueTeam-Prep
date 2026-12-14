@@ -1,4 +1,8 @@
+<img src="../assets/banners/domain-3.svg" width="100%" alt="Domain 3 banner">
+
 # 🌐 Domain 3 · Security Architecture
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
 
 **18% of SY0-701 · 4 objectives**
 
@@ -37,7 +41,6 @@ Map responsibility, trust boundaries and operational constraints before selectin
 
 **Trade-offs.** Compare availability, resilience, recovery, response time, deployment effort, scalability, cost, risk transfer, patch support, compute and power. For an unpatchable controller, document compensating controls and verify that failover preserves safety and timing.
 
-
 ---
 
 ## 3.2 · Secure Enterprise Infrastructure
@@ -59,7 +62,6 @@ Place a control where it can see or enforce the relevant traffic and choose its 
 **Access and communication.** 802.1X uses EAP to control port access; it can return authorization independently of authentication success. Layer 4 filters transport information and Layer 7 examines application context. WAFs protect web workloads, NGFWs add app-aware controls and UTM appliances combine functions. VPNs can use IPsec or TLS. SD-WAN manages paths and SASE combines wide-area connectivity with cloud-delivered controls.
 
 **SOC decision.** Expose only an HTTPS front end. Keep administrative access through the approved VPN and jump server, record the jump sessions and validate firewall rules in both permitted and denied directions.
-
 
 ---
 
@@ -83,7 +85,6 @@ Choose protection based on classification, state, authorized purpose and legal l
 
 **SOC decision.** Analytics needs aggregate payment trends. Use tokenized identifiers and masked output, restrict access to the mapping service, confirm data location and log attempts to retrieve the original values.
 
-
 ---
 
 ## 3.4 · Resilience and Recovery
@@ -106,5 +107,12 @@ Design separately for continuity, component failure and restoration after corrup
 
 **SOC decision.** After ransomware, isolate impact, identify a known-clean point, restore in a clean environment and validate integrity, dependencies and business usability before reconnecting.
 
-
 [CompTIA official exam objectives](https://lecbyo.files.cmp.optimizely.com/download/cf25ec24b8a511ef9ecbb69c0f9687be)
+
+---
+
+<div align="center">
+
+[🏠 Home](../README.md) · [📚 Modules](../Modules/README.md) · [D1](Domain-1.md) · [D2](Domain-2.md) · [D3](Domain-3.md) · [D4](Domain-4.md) · [D5](Domain-5.md) · [⚡ Quick review](Quick-Review.md)
+
+</div>

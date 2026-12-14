@@ -1,4 +1,8 @@
+<img src="assets/banners/guide.svg" width="100%" alt="Section banner">
+
 # Como estudar Security+ com uma IA
+
+[🏠 Home](README.md) · [📚 Modules](Modules/README.md) · [⏱️ Mock A](Practice/Mock-A.md) · [⏱️ Mock B](Practice/Mock-B.md)
 
 Use uma conversa por domínio ou por simulado. Anexe o guia do domínio, os objetivos oficiais e o caderno de perguntas. Guarde a chave de respostas para a correção. Os exercícios e as respostas técnicas abaixo usam inglês, como na preparação para o SY0-701.
 
@@ -38,3 +42,12 @@ Se a correção oferecer duas notas para o mesmo item, volte à resposta registr
 Para comparar tentativas, registre a data real, a dificuldade, o tempo e quais itens eram inéditos. Refaça primeiro erros de alta confiança e acertos por chute. Use telemetria fictícia ao pedir variações de um caso do trabalho.
 
 [Simulado A](Practice/Mock-A.md) · [Simulado B](Practice/Mock-B.md) · [Método em inglês](Study-Method.md)
+
+---
+
+<div align="center">
+
+[🏠 Home](README.md) · [📚 Modules](Modules/README.md) · [⏱️ Mock A](Practice/Mock-A.md) · [⏱️ Mock B](Practice/Mock-B.md)
+
+
+</div>
