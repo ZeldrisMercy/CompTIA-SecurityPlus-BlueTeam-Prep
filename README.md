@@ -1,4 +1,4 @@
-# CompTIA Security+ · Caderno de Blue Team
+# CompTIA Security+ · Blue Team Notebook
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/egress-mobile.png">
