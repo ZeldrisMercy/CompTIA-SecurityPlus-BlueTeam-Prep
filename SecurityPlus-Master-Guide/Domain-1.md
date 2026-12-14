@@ -4,23 +4,27 @@
 
 [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
+### Field note · Who can end an active session?
+
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123b62","primaryTextColor":"#f4fbff","primaryBorderColor":"#69b9f2","lineColor":"#69b9f2"}}}%%
-flowchart TD
-  A["Identify the outcome"] --> B["Select the control"] --> C["Validate the trust boundary"]
+sequenceDiagram
+    participant E as Endpoint agent
+    participant PE as Policy engine
+    participant PA as Policy administrator
+    participant PEP as Access gateway
+    E->>PE: Device posture changes
+    PE->>PA: Withdraw authorization
+    PA->>PEP: Terminate session
+    PEP-->>PA: Session closure recorded
 ```
 
 ## 1.1 · Security Controls
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Classify a control along two independent axes: its category identifies how it is implemented, while its function identifies the effect it is intended to produce.
 
-- **Categories.** Technical controls are enforced by technology, managerial controls direct risk and governance, operational controls depend on people and process, and physical controls act on the physical environment.
-- **Functions.** Preventive blocks an event, deterrent discourages it, detective identifies it, corrective restores or fixes, compensating substitutes for an unavailable primary control, and directive instructs people to act.
-- **SOC decision.** A legacy system cannot run endpoint protection.
-
-### 📘 Technical reference
+### Field notes
 
 **Categories.** Technical controls are enforced by technology, managerial controls direct risk and governance, operational controls depend on people and process, and physical controls act on the physical environment. An access policy is managerial, guard patrols are operational, a bollard is physical and a firewall is technical.
 
@@ -33,15 +37,11 @@ Classify a control along two independent axes: its category identifies how it is
 
 ## 1.2 · Fundamental Security Concepts
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Separate the security outcome (CIA), the access lifecycle (AAA) and the decision architecture (Zero Trust).
 
-- **CIA and trust.** Confidentiality limits disclosure, integrity preserves accuracy, and availability protects timely access.
-- **AAA and Zero Trust.** Authenticate people with verified credentials and workloads with certificates or managed identities.
-- **Physical and deception.** Bollards stop vehicles, fencing channels entry, vestibules control passage, and guards, badges, lighting and cameras provide complementary coverage.
-
-### 📘 Technical reference
+### Field notes
 
 **CIA and trust.** Confidentiality limits disclosure, integrity preserves accuracy, and availability protects timely access. Signatures can support non-repudiation when identity binding and key custody are trustworthy. Gap analysis compares observed controls with a target state and assigns owners to the gaps.
 
@@ -54,15 +54,11 @@ Separate the security outcome (CIA), the access lifecycle (AAA) and the decision
 
 ## 1.3 · Change Management
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Treat the change as a controlled decision with an owner, a testable result and a way to recover.
 
-- **Approval and planning.** Identify the owner, approvers and impacted stakeholders.
-- **Execution and validation.** Review allow and deny lists, restricted actions, legacy constraints and service/application restarts.
-- **SOC decision.** An approved VPN path meets the support need.
-
-### 📘 Technical reference
+### Field notes
 
 **Approval and planning.** Identify the owner, approvers and impacted stakeholders. Document the business reason, security impact, dependencies, expected downtime and operating procedure. Choose a maintenance window, capture the baseline and agree on backout triggers and responsibilities.
 
@@ -75,15 +71,11 @@ Treat the change as a controlled decision with an owner, a testable result and a
 
 ## 1.4 · Cryptographic Solutions
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Match the control to confidentiality, integrity, authenticity or key lifecycle. Record the trust assumptions for each.
 
-- **Keys and placement.** Symmetric encryption handles bulk data.
-- **Integrity and concealment.** Hashing fingerprints data.
-- **PKI and TLS.** A CA signs certificates after validation, a CSR carries the public key and requested identity, and a trust root anchors validation.
-
-### 📘 Technical reference
+### Field notes
 
 **Keys and placement.** Symmetric encryption handles bulk data. Asymmetric keys support agreement and signatures. Choose algorithm strength and key length together. Full-disk, partition, volume, file, database and record encryption differ in granularity and the point where data becomes readable. Transport encryption protects a communication channel. Escrow is controlled key recovery. A TPM supports platform-bound secrets and measurements, an HSM protects cryptographic operations, a key management system coordinates lifecycle, and a secure enclave isolates selected computation.
 

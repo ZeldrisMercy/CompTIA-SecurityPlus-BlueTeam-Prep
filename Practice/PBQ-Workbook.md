@@ -2,6 +2,8 @@
 
 Eight synthetic cases modeled on the study themes. Score one point per requested field unless a case explicitly groups entries. Open the answer after attempting each case.
 
+<a name="case-1"></a>
+
 ## PBQ 1 · Control classification and Zero Trust
 
 **Objectives:** 1.1, 1.2, 2.5 · 6 fields
@@ -13,6 +15,15 @@ A finance application requires managed devices. Its policy engine consumes devic
 3. Classify the payment verification instruction by function.
 4. Classify the bollards by category.
 
+**Response sheet**
+
+1. Decision component: ______
+2. enforcement component: ______
+3. gateway category: ______
+4. gateway function: ______
+5. payment instruction function: ______
+6. bollard category: ______
+
 <details><summary>Answer and rationale</summary>
 
 1. Policy engine evaluates the signals and makes the decision. The gateway acts as PEP. The policy administrator carries the decision to the enforcement path.
@@ -22,11 +33,21 @@ A finance application requires managed devices. Its policy engine consumes devic
 
 </details>
 
+<a name="case-2"></a>
+
 ## PBQ 2 · Remote administration change
 
 **Objectives:** 1.3, 3.2, 4.5 · 5 fields
 
 A ticket authorizes managed support laptops to reach a server through an existing VPN and jump host. During the window the SOC sees public attempts against a new remote-desktop forwarding rule. Select the corrective action, approved path, positive test, negative test and closeout evidence.
+
+**Response sheet**
+
+1. Immediate action: ______
+2. approved path: ______
+3. positive test: ______
+4. negative test: ______
+5. closeout evidence: ______
 
 <details><summary>Answer and rationale</summary>
 
@@ -34,11 +55,21 @@ Remove or block the unauthorized exposure under incident/change authority and pr
 
 </details>
 
+<a name="case-3"></a>
+
 ## PBQ 3 · Software provenance
 
 **Objectives:** 1.4, 2.2, 4.9 · 5 fields
 
 The download site passes HTTPS validation. The package hash differs from the published release hash. A signature is present, and a vendor notice reports the signing certificate may have been compromised. Choose the interpretation of HTTPS, interpretation of the mismatch, disposition, trusted verification path and alternative evidence.
+
+**Response sheet**
+
+1. TLS assurance: ______
+2. mismatch finding: ______
+3. package disposition: ______
+4. trusted verification path: ______
+5. corroborating evidence: ______
 
 <details><summary>Answer and rationale</summary>
 
@@ -46,11 +77,21 @@ HTTPS provides channel protection and server authentication under TLS. The misma
 
 </details>
 
+<a name="case-4"></a>
+
 ## PBQ 4 · Firewall rule review
 
 **Objectives:** 2.5, 3.2, 4.5 · 5 fields
 
-In a synthetic network, Internet users need HTTPS on WEB01. APP01 needs PostgreSQL on DB01 and DNS on DNS01. JUMP01 is the only permitted SSH management source for DB01. Choose the five rule entries in order.
+In a synthetic network, Internet users need HTTPS on WEB01. APP01 needs PostgreSQL on DB01 and DNS on DNS01. JUMP01 is the only permitted SSH management source for DB01. Record action, source, destination and transport for each rule. Put the default rule last. The four non-overlapping service rules can appear in any order.
+
+**Response sheet**
+
+1. Internet web access: ______
+2. app to database: ______
+3. admin to database: ______
+4. name resolution: ______
+5. default rule: ______
 
 <details><summary>Answer and rationale</summary>
 
@@ -66,6 +107,8 @@ Assume a stateful firewall and explicit acknowledgments for other unrelated flow
 
 </details>
 
+<a name="case-5"></a>
+
 ## PBQ 5 · Suspicious HTTPS egress
 
 **Objectives:** 2.4, 4.4, 4.8, 4.9 · 5 fields
@@ -80,11 +123,21 @@ Assume a stateful firewall and explicit acknowledgments for other unrelated flow
 
 Record the confirmed facts, what remains uncertain about contents, two sources to correlate and the next proportionate containment or preservation decision.
 
+**Response sheet**
+
+1. Facts: ______
+2. uncertainty: ______
+3. source one: ______
+4. source two: ______
+5. response decision: ______
+
 <details><summary>Answer and rationale</summary>
 
 The observed events support archive execution and an HTTPS session. They do not identify the payload or prove exfiltration. Compare endpoint process/file telemetry with proxy upload records or application receipts. Preserve originals and timestamps. If an active incident threshold is met, apply the approved containment and verify it. Document the gap if the proxy cannot see payload details.
 
 </details>
+
+<a name="case-6"></a>
 
 ## PBQ 6 · Ransomware recovery and backup chains
 
@@ -94,11 +147,24 @@ Service goes down at 10:40. Recovery starts at 10:45. RPO is 30 minutes and RTO 
 
 Choose the database chain, image, start approach, recovery point, data-loss interval, service-ready time, RTO outcome and RPO outcome.
 
+**Response sheet**
+
+1. DB chain: ______
+2. image: ______
+3. scheduling: ______
+4. clean point: ______
+5. data lost: ______
+6. service ready: ______
+7. RTO result: ______
+8. RPO result: ______
+
 <details><summary>Answer and rationale</summary>
 
 Full → 10:00 differential → 10:15 log, alongside the patched clean image. The chain is 50 min and the image 20 min, so validation starts at 11:35 and service is ready at 11:50. Interruption is 70 min and meets RTO. The 10:15 recovery point loses 25 minutes relative to 10:40 and meets RPO. A hash can prove backup integrity while leaving its known-clean status unresolved.
 
 </details>
+
+<a name="case-7"></a>
 
 ## PBQ 7 · Enterprise NAC and PKI
 
@@ -115,11 +181,36 @@ Valid EAP-TLS devices get corporate access. Separately verified managed hardware
 
 Assign each device to corporate, remediation or deny. Name the action for B's session, the required RADIUS server EKU, the server identity check and the remediation ACL.
 
+**Response sheet**
+
+1. Device A: ______
+2. device B: ______
+3. device C: ______
+4. device D: ______
+5. active session: ______
+6. server EKU: ______
+7. server identity: ______
+8. VLAN egress: ______
+
 <details><summary>Answer and rationale</summary>
 
 A corporate. B deny and terminate its existing session. C deny. D remediation under the explicit policy and separate hardware verification. Select a trusted RADIUS certificate with Server Authentication EKU and the expected server name in SAN. Scope the remediation VLAN ACL to the listed services. Revocation changes credential eligibility; termination removes established access.
 
+```mermaid
+flowchart TD
+    C["Managed client presents certificate"] --> V{"Revoked or identity mismatch?"}
+    V -->|Yes| D["Deny; terminate an active revoked session"]
+    V -->|No| P{"All corporate checks pass?"}
+    P -->|Yes| A["Corporate VLAN"]
+    P -->|No| M{"Recoverable issue and independently verified device?"}
+    M -->|Yes| R["Restricted remediation VLAN"]
+    M -->|No| D
+```
+
+
 </details>
+
+<a name="case-8"></a>
 
 ## PBQ 8 · Two-workload disaster recovery
 
@@ -128,6 +219,19 @@ A corporate. B deny and terminate its existing session. C deny. D remediation un
 Service is unavailable at 14:00 and recovery starts at 14:10. Database RPO is 30 min, file RPO is 20 min and platform RTO is 75 min. Latest clean database log is 13:35. Latest clean file copy is 13:45. A database full takes 22 min, a differential based on it takes 13 min and the clean log requires both and takes 10 min. File full takes 20 min, 12:00 incremental requires full and takes 12 min, and 13:45 incremental requires both and takes 9 min. Later backups contain known malicious changes. Workloads restore in parallel, then validation consumes 12 min. Production admin credentials are suspected compromised.
 
 Select both chains, both data-loss intervals, both component RPO outcomes, service-ready time, total outage, RTO outcome and the required credential posture.
+
+**Response sheet**
+
+1. DB chain: ______
+2. file chain: ______
+3. DB loss: ______
+4. file loss: ______
+5. DB RPO: ______
+6. file RPO: ______
+7. ready time: ______
+8. outage: ______
+9. RTO: ______
+10. credentials: ______
 
 <details><summary>Answer and rationale</summary>
 

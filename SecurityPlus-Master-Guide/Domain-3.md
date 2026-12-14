@@ -4,23 +4,26 @@
 
 [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
+### Field note · Which restore sets the finish time?
+
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123b62","primaryTextColor":"#f4fbff","primaryBorderColor":"#69b9f2","lineColor":"#69b9f2"}}}%%
 flowchart TD
-  A["Map the trust boundary"] --> B["Choose placement and controls"] --> C["Test recovery"]
+    S["Restore starts at 10:45"] --> F["Full backup: 25 min"]
+    F --> D["Differential: 15 min"]
+    D --> L["Clean log: 10 min"]
+    S --> I["Application image: 20 min"]
+    L --> V["Validate after both paths finish: 15 min"]
+    I --> V
+    V --> R["Service ready at 11:50"]
 ```
 
 ## 3.1 · Architecture Models
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Map responsibility, trust boundaries and operational constraints before selecting an architecture.
 
-- **Cloud and computing models.** Cloud responsibility varies by service and contract.
-- **Isolation and specialized environments.** Physical isolation and air gaps constrain connectivity; logical segmentation and software-defined networking enforce policy on shared infrastructure.
-- **Trade-offs.** Compare availability, resilience, recovery, response time, deployment effort, scalability, cost, risk transfer, patch support, compute and power.
-
-### 📘 Technical reference
+### Field notes
 
 **Cloud and computing models.** Cloud responsibility varies by service and contract. Hybrid adds cross-environment identity and logging considerations. On-premises usually retains hardware and platform duties. Review vendors and infrastructure as code (IaC) templates. Serverless retains application, identity and data duties. Microservices multiply service identities and interfaces. Containers share a host kernel while virtual machines run separate guest kernels.
 
@@ -33,15 +36,11 @@ Map responsibility, trust boundaries and operational constraints before selectin
 
 ## 3.2 · Secure Enterprise Infrastructure
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Place a control where it can see or enforce the relevant traffic and choose its failure behavior deliberately.
 
-- **Zones and devices.** Use screened subnets, management zones and tightly scoped routes to reduce exposure.
-- **Access and communication.** 802.1X uses EAP to control port access; it can return authorization independently of authentication success.
-- **SOC decision.** Expose only an HTTPS front end.
-
-### 📘 Technical reference
+### Field notes
 
 **Zones and devices.** Use screened subnets, management zones and tightly scoped routes to reduce exposure. Jump servers broker admin access; proxies mediate application traffic; load balancers distribute requests; and sensors observe. Active inline IPS can block traffic, while passive IDS or taps monitor independently. Fail-closed protects access during failure, while fail-open can preserve availability where explicitly accepted.
 
@@ -54,15 +53,11 @@ Place a control where it can see or enforce the relevant traffic and choose its 
 
 ## 3.3 · Data Protection
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Choose protection based on classification, state, authorized purpose and legal location.
 
-- **Type and classification.** Identify regulated records, trade secrets, intellectual property, legal and financial information and whether it is human-readable.
-- **State and control.** Encrypt data at rest and in transit and control access to plaintext during use.
-- **SOC decision.** Analytics needs aggregate payment trends.
-
-### 📘 Technical reference
+### Field notes
 
 **Type and classification.** Identify regulated records, trade secrets, intellectual property, legal and financial information and whether it is human-readable. Use policy-defined labels such as public, private, sensitive, confidential, restricted or critical. Record owner, processing location and access route. Geolocation describes where data resides; sovereignty concerns applicable jurisdiction.
 
@@ -75,15 +70,11 @@ Choose protection based on classification, state, authorized purpose and legal l
 
 ## 3.4 · Resilience and Recovery
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Design separately for continuity, component failure and restoration after corruption or compromise.
 
-- **Architecture and capacity.** Load balancing distributes requests; clustering coordinates nodes for service continuity.
-- **Recovery mechanics.** Set backup frequency from data-loss tolerance.
-- **SOC decision.** After ransomware, isolate impact, identify a known-clean point, restore in a clean environment and validate integrity, dependencies and business usability before reconnecting.
-
-### 📘 Technical reference
+### Field notes
 
 **Architecture and capacity.** Load balancing distributes requests; clustering coordinates nodes for service continuity. Hot sites are ready sooner than warm sites, and cold sites need more buildout. Assess geographic dispersion, platform diversity, multi-cloud operations and capacity in staffing, technology and infrastructure.
 

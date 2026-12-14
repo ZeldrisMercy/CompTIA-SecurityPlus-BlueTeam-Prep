@@ -4,23 +4,24 @@
 
 [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
+### Field note · From a payment request to a defensible finding
+
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123b62","primaryTextColor":"#f4fbff","primaryBorderColor":"#69b9f2","lineColor":"#69b9f2"}}}%%
 flowchart TD
-  A["Observe a signal"] --> B["Test competing hypotheses"] --> C["Limit exposure"]
+    A["Supplier emails new bank details"] --> B["Pause payment and preserve the request"]
+    B --> C["Call a previously verified supplier contact"]
+    C -->|Confirms change| D["Apply normal dual approval"]
+    C -->|Disputes change| E["Investigate mailbox and transaction history"]
+    C -->|Unreachable| F["Keep payment on hold"]
 ```
 
 ## 2.1 · Threat Actors and Motivations
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Record actor, access position, capability, resources and suspected motive as separate findings.
 
-- **Actor categories.** Nation-state operators may pursue strategic objectives.
-- **Motivations.** Exfiltration is acquiring or removing information.
-- **SOC decision.** A finance service account transferred an archive.
-
-### 📘 Technical reference
+### Field notes
 
 **Actor categories.** Nation-state operators may pursue strategic objectives. Organized crime usually seeks revenue. Hacktivists pursue a cause, unskilled actors often rely on existing tools, and insiders have authorized proximity or access. Shadow IT describes unsanctioned technology use and creates exposure even when the intent is convenience.
 
@@ -33,15 +34,11 @@ Record actor, access position, capability, resources and suspected motive as sep
 
 ## 2.2 · Threat Vectors and Attack Surfaces
 
-### 📓 Notebook Summary
+### Notebook summary
 
 The surface is what can be reached. The vector is how an actor reaches or influences it.
 
-- **Entry channels.** Email, SMS, instant messages, QR or image lures, attachments, voice calls and removable devices reach different parts of a workflow.
-- **Human and supplier routes.** Phishing is deceptive solicitation.
-- **SOC decision.** A real supplier mailbox requests new bank details.
-
-### 📘 Technical reference
+### Field notes
 
 **Entry channels.** Email, SMS, instant messages, QR or image lures, attachments, voice calls and removable devices reach different parts of a workflow. Vulnerable clients and agentless access paths both matter. Unsupported software, exposed ports, defaults and weak wired, wireless or Bluetooth configurations increase reachability.
 
@@ -54,15 +51,11 @@ The surface is what can be reached. The vector is how an actor reaches or influe
 
 ## 2.3 · Vulnerability Types
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Distinguish the underlying weakness from its exploitation, exposure and impact. Classify ownership and control at the affected boundary.
 
-- **Software weaknesses.** Memory injection abuses process memory, an overflow exceeds a memory boundary, and a race can invalidate a security decision between check and use.
-- **Platforms and lifecycle.** Include outdated firmware, legacy hardware, end-of-life devices, virtualization escape and inappropriate resource reuse.
-- **SOC decision.** Confirm a public storage policy and compare it with the approved baseline.
-
-### 📘 Technical reference
+### Field notes
 
 **Software weaknesses.** Memory injection abuses process memory, an overflow exceeds a memory boundary, and a race can invalidate a security decision between check and use. Malicious updates abuse distribution trust. SQL injection crosses a query boundary and cross-site scripting crosses a browser content boundary. OS weaknesses can affect the kernel, services or drivers.
 
@@ -75,15 +68,11 @@ Distinguish the underlying weakness from its exploitation, exposure and impact. 
 
 ## 2.4 · Indicators of Malicious Activity
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Tie observations to plausible behaviors. Corroborate them before declaring cause or attribution.
 
-- **Malware and physical indicators.** Ransomware encrypts or disrupts access, a Trojan misrepresents its purpose, a worm self-propagates, and a virus attaches to a host.
-- **Network and application indicators.** Distributed denial of service consumes capacity; reflection redirects third-party replies, and amplification increases volume.
-- **Identity and evidence.** Spraying uses a small set of guesses across many accounts, brute force repeats guesses, and stuffing attempts reused credentials.
-
-### 📘 Technical reference
+### Field notes
 
 **Malware and physical indicators.** Ransomware encrypts or disrupts access, a Trojan misrepresents its purpose, a worm self-propagates, and a virus attaches to a host. Spyware and keyloggers collect activity, a logic bomb depends on a trigger, and a rootkit conceals privileged activity. Bloatware adds unwanted components and risk. Physical scenarios include forced access, RFID cloning and environmental disruption.
 
@@ -96,15 +85,11 @@ Tie observations to plausible behaviors. Corroborate them before declaring cause
 
 ## 2.5 · Enterprise Mitigations
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Reduce what is reachable, limit permissions, harden hosts and verify that controls remain effective.
 
-- **Reach and privilege.** Segment networks to limit movement, then enforce paths with access control lists (ACLs) and permissions.
-- **Baseline and lifecycle.** Enforce configurations, patch tested updates, remove unnecessary software, disable unused protocols and ports and reset defaults.
-- **SOC decision.** For an unsupported manufacturing controller, use an approved management path, segment it from other networks, monitor its interactions and assign a replacement owner.
-
-### 📘 Technical reference
+### Field notes
 
 **Reach and privilege.** Segment networks to limit movement, then enforce paths with access control lists (ACLs) and permissions. Apply least privilege to people and workloads. Isolate affected devices when containment takes priority and use application allow lists when only known software should execute.
 

@@ -1,26 +1,60 @@
-# 🛡️ CompTIA Security+ · Blue Team Prep
+# CompTIA Security+ · Caderno de Blue Team
 
-![Escudo azul e roxo da trilha Security+](assets/security-plus-blue-team-banner.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/egress-mobile.png">
+  <img src="assets/egress.png" alt="Caso de treino DEV-21. Das 09:00 às 09:08 UTC, VPN, endpoint, firewall, DLP e proxy registram cinco eventos em sequência.">
+</picture>
 
-Documentação da minha preparação para o **CompTIA Security+ (SY0-701)**, concluída com aprovação em dezembro de 2026. O projeto segue o formato do [ISC2 CC BlueTeam Prep](https://github.com/ZeldrisMercy/ISC2-CC-BlueTeam-Prep), com foco em Blue Team, SOC e decisões de segurança aplicadas a infraestrutura.
+Às 09:02, alguém abre um compactador na estação DEV-21. Dois minutos depois, o firewall registra uma conexão HTTPS de saída. Antes de escrever *“houve exfiltração”* no relatório, **qual registro ligaria o processo ao envio de um arquivo?** Esse é o ponto de partida do [PBQ de investigação](Practice/PBQ-Workbook.md#case-5).
 
-Os guias e exercícios estão em **inglês**, o idioma que usei na preparação e no exame.
+Estudei e fiz a prova em inglês. Passei no SY0-701 em 12 de dezembro de 2026. Reuni aqui as notas dos 28 objetivos e os exercícios que uso para revisitar as decisões da prova com olhar de SOC.
 
-## 🗺️ Mapa de estudo
+## Três casos para abrir o caderno
 
-| Domínio | Guia | Peso no exame | Objetivos |
-|---|---|---:|---:|
-| 🔐 1 | [General Security Concepts](SecurityPlus-Master-Guide/Domain-1.md) | 12% | 4 |
-| 🔎 2 | [Threats, Vulnerabilities and Mitigations](SecurityPlus-Master-Guide/Domain-2.md) | 22% | 5 |
-| 🌐 3 | [Security Architecture](SecurityPlus-Master-Guide/Domain-3.md) | 18% | 4 |
-| 🛡️ 4 | [Security Operations](SecurityPlus-Master-Guide/Domain-4.md) | 28% | 9 |
-| ⚖️ 5 | [Security Program Management and Oversight](SecurityPlus-Master-Guide/Domain-5.md) | 20% | 6 |
+| Caso | Decisão que o exercício pede |
+|---|---|
+| [Atualização de software](Practice/PBQ-Workbook.md#case-3) | O HTTPS é válido, o hash diverge e há um aviso sobre o certificado de assinatura. Que evidência permite liberar o pacote? |
+| [Recuperação após ransomware](Practice/PBQ-Workbook.md#case-6) | Escolher uma cadeia limpa de backups e calcular quanto dado se perde e a que horas o serviço volta. |
+| [Acesso corporativo com EAP-TLS](Practice/PBQ-Workbook.md#case-7) | Decidir quais dispositivos entram na rede, quais vão para remediação e o que fazer com uma sessão já aberta. |
 
-## 🧪 Prática
+## Do alerta à evidência
 
-- [Quick Review](SecurityPlus-Master-Guide/Quick-Review.md) para revisar distinções frequentes.
-- [PBQ Workbook](Practice/PBQ-Workbook.md) com oito casos e gabaritos recolhíveis.
-- [Mock A](Practice/Mock-A.md) e [Mock B](Practice/Mock-B.md), 15 questões por bloco e correção separada.
-- [Study Method](Study-Method.md) com Notebook Summary manuscrito, confiança por questão, relatório pós-avaliação e revisão espaçada.
+No caso da DEV-21, três fontes respondem a perguntas diferentes. A coincidência de horários justifica investigar. Para concluir o que saiu da estação, ainda é preciso ligar processo, conexão e arquivo.
 
-Os cenários de treino são autorais, com dados sintéticos. A referência principal é o [edital oficial do SY0-701 V7](https://lecbyo.files.cmp.optimizely.com/download/cf25ec24b8a511ef9ecbb69c0f9687be).
+```mermaid
+flowchart TD
+    A["Conexão HTTPS às 09:04"] --> E["Endpoint: qual processo abriu o socket?"]
+    A --> P["Proxy: houve upload e para qual destino?"]
+    E --> C["Correlacionar host, sessão e horário"]
+    P --> C
+    C --> F["Aplicação de destino: existe recibo do arquivo?"]
+```
+
+## Guias por domínio
+
+| Guia em inglês | Pergunta de referência | Peso |
+|---|---|---:|
+| [01 · General Security Concepts](SecurityPlus-Master-Guide/Domain-1.md) | Quem decide o acesso e quem consegue encerrá-lo? | 12% |
+| [02 · Threats, Vulnerabilities and Mitigations](SecurityPlus-Master-Guide/Domain-2.md) | Até onde os indícios sustentam uma hipótese sobre o atacante? | 22% |
+| [03 · Security Architecture](SecurityPlus-Master-Guide/Domain-3.md) | Se o banco e a aplicação voltam em paralelo, qual caminho determina o tempo de recuperação? | 18% |
+| [04 · Security Operations](SecurityPlus-Master-Guide/Domain-4.md) | Que fonte de telemetria responde à pergunta do incidente? | 28% |
+| [05 · Security Program Management and Oversight](SecurityPlus-Master-Guide/Domain-5.md) | Quem aceita o risco residual e qual evidência fica registrada? | 20% |
+
+## Como eu revisava
+
+Eu escrevia o **Notebook Summary** à mão, respondia em inglês e marcava minha confiança antes de abrir o gabarito. Num exercício de mudança, a palavra decisiva era **VPN**. Restringir a origem numa regra de RDP ainda deixaria aberto um caminho que o chamado não autorizava. Anotar a restrição do cenário me ajudava a revisar o motivo da resposta. [Método de estudo](Study-Method.md) · [Caso de acesso remoto](Practice/PBQ-Workbook.md#case-2)
+
+## Simulados, IA e PDFs
+
+| Material | Como usar |
+|---|---|
+| [Simulado A](Practice/Mock-A.md) · [Simulado B](Practice/Mock-B.md) | Cada prova tem 20 questões e duas PBQs com seis decisões cada. Reserve 45 minutos por prova e anote sua confiança. |
+| [Caderno de oito PBQs](Practice/PBQ-Workbook.md) | Treine uma habilidade por vez, de análise de tráfego a recuperação de backups. |
+| [Como estudar com uma IA](Study-with-AI.md) | Quatro prompts para aplicar a prova, registrar respostas, corrigir com a rubrica e retestar erros. |
+| [Quick Review](SecurityPlus-Master-Guide/Quick-Review.md) | Consulte distinções técnicas que aparecem nos casos. |
+
+**Para baixar ou imprimir:** [Guia dos 28 objetivos e método com IA](PDF/SecurityPlus-Field-Guide.pdf) · [Caderno de provas e PBQs](PDF/SecurityPlus-Practice.pdf) · [Gabaritos comentados](PDF/SecurityPlus-Answer-Key.pdf).
+
+Do meu compêndio de novembro, incluí as páginas originais sobre a montagem de uma aula e o exemplo completo de formato do módulo 2.1. [Baixar seleção do compêndio (11 páginas)](PDF/Studies-Compendium-Selections.pdf).
+
+[PDF oficial dos objetivos SY0-701](https://lecbyo.files.cmp.optimizely.com/download/cf25ec24b8a511ef9ecbb69c0f9687be) · [Caderno anterior da ISC2 CC](https://github.com/ZeldrisMercy/ISC2-CC-BlueTeam-Prep)

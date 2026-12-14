@@ -4,23 +4,25 @@
 
 [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
+### Field note · Who owns the exception?
+
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123b62","primaryTextColor":"#f4fbff","primaryBorderColor":"#69b9f2","lineColor":"#69b9f2"}}}%%
 flowchart TD
-  A["Identify the obligation or risk"] --> B["Assign ownership and treatment"] --> C["Collect evidence and review"]
+    A["Controller cannot yet be patched"] --> B["Engineer documents exposure and alternatives"]
+    B --> C["Operations validates a temporary network restriction"]
+    C --> D{"Residual risk within delegated authority?"}
+    D -->|Yes| E["Risk owner signs a time-limited decision"]
+    D -->|No| F["Escalate to the responsible authority"]
+    E --> G["Review at expiry or when the vendor validates a fix"]
 ```
 
 ## 5.1 · Security Governance
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Assign decision rights and translate objectives into policies, mandatory standards and usable operating procedures.
 
-- **Documents and obligations.** Policies establish intent for acceptable use, information security, continuity, recovery, incident response, secure development and change management.
-- **Structure and roles.** Boards, committees and government entities provide different oversight.
-- **SOC decision.** After an access exception, document decision authority, expiry, compensating controls and evidence for revision.
-
-### 📘 Technical reference
+### Field notes
 
 **Documents and obligations.** Policies establish intent for acceptable use, information security, continuity, recovery, incident response, secure development and change management. Standards define required password, access, physical and encryption settings. Procedures and playbooks describe execution; guidelines advise. Track legal, regulatory and industry obligations at relevant local, national and global levels.
 
@@ -33,15 +35,11 @@ Assign decision rights and translate objectives into policies, mandatory standar
 
 ## 5.2 · Risk Management
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Identify, assess, analyze, treat, report and monitor risk. Connect priorities to business impact and ownership.
 
-- **Analysis.** Use qualitative ratings or quantitative estimates.
-- **Treatment and oversight.** A risk register stores owners, indicators, thresholds and responses.
-- **Business impact.** BIA identifies critical functions, dependencies and disruption costs.
-
-### 📘 Technical reference
+### Field notes
 
 **Analysis.** Use qualitative ratings or quantitative estimates. Single loss expectancy (SLE) equals asset value times exposure factor. Annualized loss expectancy (ALE) equals SLE times annualized rate of occurrence (ARO). Record likelihood or probability, impact, assumptions and uncertainty. Assess ad hoc, once, periodically or continuously based on the decision.
 
@@ -54,15 +52,11 @@ Identify, assess, analyze, treat, report and monitor risk. Connect priorities to
 
 ## 5.3 · Third-Party Risk
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Evaluate what a vendor can access, how its controls are verified and what evidence is required throughout the relationship.
 
-- **Selection and review.** Conduct due diligence, declare conflicts, assess supply-chain dependencies and check questionnaire answers against audit evidence, independent assessments and authorized test reports.
-- **Agreement roles.** An SLA sets service targets.
-- **SOC decision.** Ask the managed service provider for incident notice terms, subcontractor visibility and proof of access review.
-
-### 📘 Technical reference
+### Field notes
 
 **Selection and review.** Conduct due diligence, declare conflicts, assess supply-chain dependencies and check questionnaire answers against audit evidence, independent assessments and authorized test reports. Specify a right to audit when needed. Set rules of engagement for any assessment and monitor conditions after onboarding.
 
@@ -75,15 +69,11 @@ Evaluate what a vendor can access, how its controls are verified and what eviden
 
 ## 5.4 · Compliance and Privacy
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Map obligations to controls, evidence, owners and reporting. Escalate jurisdiction-specific questions to the appropriate privacy or legal owner.
 
-- **Reporting and assurance.** Track reporting internally and externally.
-- **Data rights and roles.** Identify data subjects, controllers, processors and ownership.
-- **SOC decision.** For an exposure involving personal data, preserve facts, involve the privacy owner and record affected data and locations.
-
-### 📘 Technical reference
+### Field notes
 
 **Reporting and assurance.** Track reporting internally and externally. Demonstrate due care through safeguards and due diligence through ongoing review. Use attestations, acknowledgments, monitoring and automation with evidence checks. Possible consequences include fines, sanctions, reputational harm, license loss and contractual effects.
 
@@ -96,15 +86,11 @@ Map obligations to controls, evidence, owners and reporting. Escalate jurisdicti
 
 ## 5.5 · Audits and Assessments
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Select assurance based on the question, evidence standard, independence and permitted scope.
 
-- **Audit forms.** An attestation formally declares or confirms a claim.
-- **Testing scope.** Authorized penetration tests can be physical, offensive, defensive or integrated.
-- **SOC decision.** An assessor asks for proof of quarterly access review.
-
-### 📘 Technical reference
+### Field notes
 
 **Audit forms.** An attestation formally declares or confirms a claim. Internal audits, compliance checks, audit committees and self-assessments provide different independence. External approaches include regulator examinations, independent third-party audits and other assessments. Link findings to controls, evidence, owners and remediation.
 
@@ -117,15 +103,11 @@ Select assurance based on the question, evidence standard, independence and perm
 
 ## 5.6 · Security Awareness
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Build a recurring program around behaviors people can recognize, report and repeat.
 
-- **Recognize and respond.** Teach phishing indicators and safe reporting, including what to preserve and when to escalate.
-- **Operate the program.** Develop role-focused content, onboard staff, repeat and update training, run approved simulations and monitor reporting.
-- **SOC decision.** After a simulation, reward prompt reporting, clarify the reporting channel and tune training where ambiguity was high.
-
-### 📘 Technical reference
+### Field notes
 
 **Recognize and respond.** Teach phishing indicators and safe reporting, including what to preserve and when to escalate. Distinguish risky, unexpected and unintentional behavior before assigning intent. Cover policy, situational awareness, insider risk, passwords, removable media and cables, social engineering, operational security and hybrid work.
 

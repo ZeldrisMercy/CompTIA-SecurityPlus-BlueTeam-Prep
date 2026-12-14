@@ -4,23 +4,28 @@
 
 [Study hub](../README.md) · [Quick Review](Quick-Review.md) · [PBQ Workbook](../Practice/PBQ-Workbook.md)
 
+### Field note · How much does the firewall record prove?
+
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#123b62","primaryTextColor":"#f4fbff","primaryBorderColor":"#69b9f2","lineColor":"#69b9f2"}}}%%
 flowchart TD
-  A["Collect telemetry"] --> B["Correlate and decide"] --> C["Respond and verify"]
+    F["Allowed HTTPS flow"] --> N["Firewall: time and destination"]
+    F --> H["Endpoint: socket and process owner"]
+    F --> A["Application: request and receipt"]
+    N --> T["Align clocks and join identifiers"]
+    H --> T
+    A --> T
+    T --> J{"File transfer corroborated?"}
+    J -->|Yes| S["Document file, source and destination"]
+    J -->|Insufficient evidence| U["State the gap and preserve records"]
 ```
 
 ## 4.1 · Secure Computing Resources
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Establish, deploy and maintain a baseline. Measure drift and validate the setting on the target platform before broad rollout.
 
-- **Hardening targets.** Workstations and servers need minimal services and current protection; switches and routers need management restrictions; cloud resources need secure policies and logging.
-- **Wireless and mobile.** Survey coverage and interference with heat maps.
-- **Application safeguards.** Validate inputs, use Secure and HttpOnly cookies as appropriate, scan code statically, verify package signing and isolate untrusted execution in sandboxes.
-
-### 📘 Technical reference
+### Field notes
 
 **Hardening targets.** Workstations and servers need minimal services and current protection; switches and routers need management restrictions; cloud resources need secure policies and logging. Mobile, IoT, embedded, ICS/SCADA and RTOS equipment require device-specific baselines and approved patch windows.
 
@@ -33,15 +38,11 @@ Establish, deploy and maintain a baseline. Measure drift and validate the settin
 
 ## 4.2 · Asset Management
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Know what you own, who is accountable and what information the asset handles throughout its lifecycle.
 
-- **Acquire and track.** Procurement checks supplier, support life and security requirements.
-- **Retire and retain.** Revoke access, remove monitoring and recover entitlements as appropriate.
-- **SOC decision.** An unmanaged laptop appears during investigation.
-
-### 📘 Technical reference
+### Field notes
 
 **Acquire and track.** Procurement checks supplier, support life and security requirements. Assign an owner, classify hardware, software and data and record location, version and dependencies. Compare the inventory against approved enumeration and discovery. Investigate unknown assets and duplicate records.
 
@@ -54,15 +55,11 @@ Know what you own, who is accountable and what information the asset handles thr
 
 ## 4.3 · Vulnerability Management
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Discover, confirm, prioritize, remediate and validate vulnerabilities against the asset context and organizational risk.
 
-- **Discovery.** Use scans, static and dynamic application analysis, dependency monitoring and software bills of materials (SBOMs).
-- **Analysis and treatment.** A CVE identifies a disclosed vulnerability; CVSS describes technical severity.
-- **Closure.** Rescan, audit or verify the relevant configuration and report remaining risk.
-
-### 📘 Technical reference
+### Field notes
 
 **Discovery.** Use scans, static and dynamic application analysis, dependency monitoring and software bills of materials (SBOMs). Add OSINT, vendor feeds, industry sharing, monitored dark-web intelligence, audits, authorized security testing and responsible disclosure or bounty programs.
 
@@ -75,15 +72,11 @@ Discover, confirm, prioritize, remediate and validate vulnerabilities against th
 
 ## 4.4 · Monitoring and Alerting
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Build an evidence pipeline from collection and aggregation to alert triage, response, validation and archival.
 
-- **Collection and tools.** Collect from systems, infrastructure and applications.
-- **Alert operations.** Normalize time and identifiers, track missing sources, scan and report on coverage, archive with retention controls and tune alerts after validation.
-- **SOC decision.** For recurring outbound alerts, correlate destination flow, process ownership, DNS context and workload schedule.
-
-### 📘 Technical reference
+### Field notes
 
 **Collection and tools.** Collect from systems, infrastructure and applications. Agents provide local detail; agentless collection depends on exposed interfaces. SIEM centralizes and correlates events, antivirus detects known malware patterns and DLP monitors or limits data movement. SNMP traps signal device events; NetFlow gives flow metadata. SCAP and benchmarks support configuration checks, while scanners assess known exposures.
 
@@ -96,15 +89,11 @@ Build an evidence pipeline from collection and aggregation to alert triage, resp
 
 ## 4.5 · Enterprise Security Controls
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Select controls by placement, signal and enforcement action, then verify expected traffic and blocked behavior.
 
-- **Network and hosts.** Review ordered firewall rules, screened subnets, ports and transport.
-- **Mail and data.** SPF checks authorized senders for an envelope domain, DKIM signs mail, and DMARC checks alignment with the visible From domain and conveys policy/reporting.
-- **SOC decision.** Block a known malicious domain at DNS, investigate affected endpoints with EDR and restrict sensitive uploads with DLP.
-
-### 📘 Technical reference
+### Field notes
 
 **Network and hosts.** Review ordered firewall rules, screened subnets, ports and transport. IDS trends and signatures inform triage; IPS can enforce. Agent and proxy web filters use URL reputation, categories and block rules. DNS filtering controls requested destinations. Group Policy and SELinux enforce host settings. File integrity monitoring (FIM) tracks changes, NAC controls network access, EDR observes and responds on endpoints, XDR correlates across sources, and behavior analytics detects deviations.
 
@@ -117,15 +106,11 @@ Select controls by placement, signal and enforcement action, then verify expecte
 
 ## 4.6 · Identity and Access Management
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Verify identity, provision needed access, re-attest entitlements and revoke access across the full lifecycle.
 
-- **Lifecycle and access models.** Identity proofing establishes who is enrolling.
-- **Federation and factors.** SSO reuses an authenticated session, federation crosses a trust boundary.
-- **Credentials and elevation.** Favor strong unique passwords and managers, consider length, complexity, reuse, age and expiry against policy and risk, and protect enrollment for passwordless methods.
-
-### 📘 Technical reference
+### Field notes
 
 **Lifecycle and access models.** Identity proofing establishes who is enrolling. Provision and deprovision accounts, sessions and tokens. Document entitlement implications and attestation. Mandatory controls rely on centrally enforced labels, discretionary controls on owner choices, role-based on job roles, rule-based on system rules and attribute-based on contextual attributes. Apply least privilege and time restrictions.
 
@@ -138,15 +123,11 @@ Verify identity, provision needed access, re-attest entitlements and revoke acce
 
 ## 4.7 · Automation and Orchestration
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Automate repeatable actions and coordinate tools only when policy, inputs, approval and validation are clear.
 
-- **Safe use cases.** Provision users and resources, enforce guardrails and security groups, open or escalate tickets, change services or access and run continuous integration tests.
-- **Benefits and risks.** Consistent baselines, faster reaction, safe scaling, time savings and reduced repetitive work support staff.
-- **SOC decision.** A validated alert creates a ticket and enriches endpoints automatically.
-
-### 📘 Technical reference
+### Field notes
 
 **Safe use cases.** Provision users and resources, enforce guardrails and security groups, open or escalate tickets, change services or access and run continuous integration tests. APIs should use dedicated scoped identities and log each action. Orchestration coordinates actions across systems while automation can execute a single task.
 
@@ -159,15 +140,11 @@ Automate repeatable actions and coordinate tools only when policy, inputs, appro
 
 ## 4.8 · Incident Response
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Prepare, detect, analyze, contain, eradicate, recover and learn. Adjust ordering when the situation requires immediate action to prevent greater harm.
 
-- **Practice and analysis.** Train roles and test through table tops and simulations.
-- **Forensics.** Issue or follow legal hold when applicable, preserve originals, document chain of custody, acquire and hash evidence, and produce a report tied to sources.
-- **SOC decision.** A workstation shows unexpected encryption.
-
-### 📘 Technical reference
+### Field notes
 
 **Practice and analysis.** Train roles and test through table tops and simulations. Threat hunting tests a hypothesis proactively. Root cause analysis reconstructs the contributing conditions. A playbook defines decisions and roles; a runbook details a specific execution sequence.
 
@@ -180,15 +157,11 @@ Prepare, detect, analyze, contain, eradicate, recover and learn. Adjust ordering
 
 ## 4.9 · Investigation Data Sources
 
-### 📓 Notebook Summary
+### Notebook summary
 
 Pick the source that can actually answer the question. Build a timeline across clocks, identities and systems.
 
-- **Signals.** Firewall logs show decisions and flows; network logs and captures add connections or packet details.
-- **Supporting views.** Scans show observed vulnerabilities, automated reports summarize results and dashboards reflect the underlying telemetry.
-- **SOC decision.** For a suspected export, correlate application requests and account sessions with endpoint lineage and egress flow.
-
-### 📘 Technical reference
+### Field notes
 
 **Signals.** Firewall logs show decisions and flows; network logs and captures add connections or packet details. IDS/IPS provides detections, endpoint telemetry shows process lineage, OS security logs show account and policy events, and application logs show actions in business context. Metadata can establish timing, ownership or origin clues.
 
