@@ -11,7 +11,13 @@ Estudei e fiz a prova em inglês. Passei no SY0-701 em 12 de dezembro de 2026. R
 
 [Índice de conceitos por nome e aplicação nos 28 objetivos](Concept-Index.md)
 
-## Aulas do caderno de estudos
+## Módulos completos
+
+Cada objetivo tem caderno manuscrito, notas técnicas, investigação SOC, distinções de prova, avaliação e critérios de conclusão. Comece pelo [índice dos 28 módulos](Concept-Index.md).
+
+**Cadernos integrais em PDF:** [Domínio 1](PDF/Domain-1-Notebook.pdf) · [Domínio 2](PDF/Domain-2-Notebook.pdf) · [Domínio 3](PDF/Domain-3-Notebook.pdf) · [Domínio 4](PDF/Domain-4-Notebook.pdf) · [Domínio 5](PDF/Domain-5-Notebook.pdf)
+
+## Aulas recuperadas do chat de estudos
 
 Estas seções recuperam as aulas de setembro a novembro, incluindo o Notebook Summary manuscrito, os modelos mentais, as comparações e as aplicações em infraestrutura. O suplemento de criptografia registra a revisão feita depois da primeira aula. Para a cobertura do edital inteiro, use os cinco guias de domínio abaixo.
 
